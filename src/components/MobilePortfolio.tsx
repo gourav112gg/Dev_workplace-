@@ -597,7 +597,7 @@ export default function MobilePortfolio() {
                   <span className="font-mono-code text-[11px] text-zinc-500">Apr 2022 – Mar 2023</span>
                 </div>
                 <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-0.5">
-                  Matriculation (Class X), PCM · NCC “A” Certificate
+                  Matriculation (Class X) · NCC “A” Certificate
                 </p>
               </div>
             </div>
