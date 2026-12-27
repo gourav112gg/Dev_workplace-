@@ -217,10 +217,16 @@ const PROJECTS: {
 ];
 
 const ACHIEVEMENTS = [
-  { title: "Smart India Hackathon (SIH) 2026", sub: "Participant · Team Ravikishan_Phantoms (SatQuery AI)", date: "2026" },
+  { title: "3rd Position — MATLAB & Simulink Project Competition", sub: "CGC University, Mohali · IEEE Student Branch & Electrovision Club", date: "2026" },
+  { title: "Build2Fly – Drone Assembly & Integration Bootcamp (28/30)", sub: "NIT Jalandhar × CGC University, Mohali (MeitY)", date: "Sep 2026" },
+  { title: "Java Programming Fundamentals", sub: "Infosys Springboard · Verified on Wingspan", date: "Sep 2026" },
+  { title: "Real-World API Integration using Java", sub: "Tensorik Technologies Pvt. Ltd. (verify/17556f)", date: "May 2026" },
+  { title: "IBM SkillsBuild — Data Fundamentals & GenAI Analytics", sub: "IBM Digital Credentials (2x)", date: "2026" },
+  { title: "CodeZen & CSE Workshop Coordination (4x)", sub: "Python Bootcamp, Bug Bounty, Java API, Python Meets GenAI", date: "2026" },
+  { title: "Letter of Recommendation — Data Analytics Intern", sub: "ReadyNest Corp. (Ref: RN/LOR/2026/DA029)", date: "Aug 2026" },
+  { title: "Letter of Promotion — Marketing Lead", sub: "CodeZen Community (Ref: CZ/PROM/2026/ML008)", date: "Aug 2026" },
+  { title: "Smart India Hackathon (SIH) 2026", sub: "Team Ravikishan_Phantoms (SatQuery AI)", date: "2026" },
   { title: "NCC “A” Certificate", sub: "National Cadet Corps (India)", date: "2023" },
-  { title: "Full-Stack & Data Analytics Internship", sub: "ReadyNest Corp. · Built VendorOS", date: "Jul 2026" },
-  { title: "Promoted to Marketing Team Lead", sub: "CodeZen Community", date: "Aug 2026" },
 ];
 
 const NOTES = [
